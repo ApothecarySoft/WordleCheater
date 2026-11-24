@@ -12,14 +12,14 @@ word = random.choice(lines)
 
 guessCounter = 0
 
-while(True):
+while True:
     guessCounter += 1
     guessStr = input().lower().strip()
 
     hint = [0 for i in range(5)]
 
     if guessStr == word:
-        break;
+        break
 
     for i in range(5):
         guessChar = guessStr[i]
